@@ -33,6 +33,50 @@
         url('image.jpg') no-repeat center center / cover;
     }
 
+    .atelier-banner {
+      position: absolute;
+      z-index: 2;
+      top: 0;
+      left: 0;
+      right: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      box-sizing: border-box;
+      min-height: 48px;
+      padding: 14px 20px;
+      background: #fff;
+      color: #000;
+      text-align: center;
+      text-decoration: none;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 2.4px;
+      line-height: 1.6;
+      text-transform: uppercase;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    .atelier-banner:hover,
+    .atelier-banner:focus-visible {
+      background: #111;
+      color: #fff;
+    }
+
+    .atelier-banner:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: -4px;
+    }
+
+    .atelier-banner .arrow {
+      flex: 0 0 auto;
+      font-family: sans-serif;
+      font-size: 14px;
+      letter-spacing: 0;
+    }
+
     .overlay {
       position: absolute;
       left: 50%;
@@ -123,6 +167,13 @@
     }
 
     @media (max-width: 768px) {
+      .atelier-banner {
+        padding: 12px 14px;
+        font-size: 11px;
+        letter-spacing: 1.4px;
+        gap: 8px;
+      }
+
       .overlay {
         bottom: 28px;
         gap: 18px;
@@ -153,6 +204,10 @@
 </head>
 <body>
   <div class="background">
+    <a class="atelier-banner" href="https://www.apothecaatelier.com/shop/clothing/womenswear/voft?utm_source=voftvaleriyaolkhova.com&amp;utm_medium=referral&amp;utm_campaign=atelier_banner">
+      <span>Discover VO/ft at Apotheca Atelier</span>
+      <span class="arrow" aria-hidden="true">&#8599;</span>
+    </a>
     <div class="overlay">
       <form
         id="sib-form"
